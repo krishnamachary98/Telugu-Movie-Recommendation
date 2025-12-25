@@ -1,0 +1,83 @@
+movie,genre,actor,director,year,language
+Baahubali,Action,Prabhas,Rajamouli,2015,Telugu
+Baahubali 2,Action,Prabhas,Rajamouli,2017,Telugu
+RRR,Action,NTR;Ram Charan,Rajamouli,2022,Telugu
+Magadheera,Fantasy,Ram Charan,Rajamouli,2009,Telugu
+Eega,Fantasy,Nani,Rajamouli,2012,Telugu
+Chatrapathi,Action,Prabhas,Rajamouli,2005,Telugu
+Vikramarkudu,Action,Ravi Teja,Rajamouli,2006,Telugu
+Maryada Ramanna,Comedy,Sunil,Rajamouli,2010,Telugu
+Sye,Sports,Nikhil,Rajamouli,2004,Telugu
+Pokiri,Action,Mahesh Babu,Puri Jagannadh,2006,Telugu
+Businessman,Action,Mahesh Babu,Puri Jagannadh,2012,Telugu
+Temper,Action,NTR,Puri Jagannadh,2015,Telugu
+Ismart Shankar,Action,Ram,Puri Jagannadh,2019,Telugu
+Desamuduru,Romance,Allu Arjun,Puri Jagannadh,2007,Telugu
+Loafer,Action,Varun Tej,Puri Jagannadh,2015,Telugu
+Athadu,Action,Mahesh Babu,Trivikram,2005,Telugu
+Khaleja,Fantasy,Mahesh Babu,Trivikram,2010,Telugu
+Julayi,Action,Allu Arjun,Trivikram,2012,Telugu
+Attarintiki Daredi,Drama,Pawan Kalyan,Trivikram,2013,Telugu
+S/O Satyamurthy,Drama,Allu Arjun,Trivikram,2015,Telugu
+Ala Vaikunta Puramuloo,Drama,Allu Arjun,Trivikram,2020,Telugu
+Jalsa,Action,Pawan Kalyan,Trivikram,2008,Telugu
+Arya,Romance,Allu Arjun,Sukumar,2004,Telugu
+Arya 2,Romance,Allu Arjun,Sukumar,2009,Telugu
+Jagadam,Action,Ram,Sukumar,2007,Telugu
+Rangasthalam,Drama,Ram Charan,Sukumar,2018,Telugu
+Pushpa,Action,Allu Arjun,Sukumar,2021,Telugu
+100% Love,Romance,Naga Chaitanya,Sukumar,2011,Telugu
+Srimanthudu,Drama,Mahesh Babu,Koratala Siva,2015,Telugu
+Janatha Garage,Drama,NTR,Koratala Siva,2016,Telugu
+Bharat Ane Nenu,Drama,Mahesh Babu,Koratala Siva,2018,Telugu
+Acharya,Drama,Chiranjeevi,Koratala Siva,2022,Telugu
+Mirchi,Action,Prabhas,Koratala Siva,2013,Telugu
+Leader,Political,Rana Daggubati,Shekhar Kammula,2010,Telugu
+Happy Days,Drama,Varun Sandesh,Shekhar Kammula,2007,Telugu
+Fidaa,Romance,Varun Tej,Shekhar Kammula,2017,Telugu
+Love Story,Romance,Naga Chaitanya,Shekhar Kammula,2021,Telugu
+Jersey,Sports,Nani,Gowtam Tinnanuri,2019,Telugu
+Shyam Singha Roy,Drama,Nani,Rahul Sankrityan,2021,Telugu
+Dasara,Action,Nani,Srikanth Odela,2023,Telugu
+Gentleman,Thriller,Nani,Mohan Krishna Indraganti,2016,Telugu
+Gabbar Singh,Action,Pawan Kalyan,Harish Shankar,2012,Telugu
+DJ,Action,Allu Arjun,Harish Shankar,2017,Telugu
+Race Gurram,Action,Allu Arjun,Suren,2014,Telugu
+Sarrainodu,Action,Allu Arjun,Boyapati Srinu,2016,Telugu
+Akhanda,Action,Balakrishna,Boyapati Srinu,2021,Telugu
+Legend,Action,Balakrishna,Boyapati Srinu,2014,Telugu
+Pokiri Raja,Action,Ravi Teja,Ram Gopal Varma,2016,Telugu
+Krack,Action,Ravi Teja,Gopichand Malineni,2021,Telugu
+Don Seenu,Comedy,Ravi Teja,Gopichand Malineni,2010,Telugu
+Geetha Govindam,Romance,Vijay Deverakonda,Parasuram,2018,Telugu
+Arjun Reddy,Romance,Vijay Deverakonda,Sandeep Reddy Vanga,2017,Telugu
+Dear Comrade,Romance,Vijay Deverakonda,Bharat Kamma,2019,Telugu
+Kushi,Romance,Pawan Kalyan,SJ Suryah,2001,Telugu
+Thammudu,Sports,Pawan Kalyan,Arun Prasad,1999,Telugu
+Badri,Romance,Pawan Kalyan,Puri Jagannadh,2000,Telugu
+Rudhramadevi,Historical,Anushka Shetty,Gunasekhar,2015,Telugu
+Arundhati,Horror,Anushka Shetty,Kodi Ramakrishna,2009,Telugu
+Vedam,Drama,Allu Arjun,Krish,2010,Telugu
+Agent Sai Srinivasa Athreya,Thriller,Naveen Polishetty,Swaroop RSJ,2019,Telugu
+Brochevarevarura,Comedy,Sree Vishnu,Vivek Athreya,2019,Telugu
+Ante Sundaraniki,Romance,Nani,Vivek Athreya,2022,Telugu
+VeeraSimha,Action,Prabhas,Rajamouli,2014,Telugu
+VeeraSimhaReturns,Action,Prabhas,Rajamouli,2018,Telugu
+DharmaYoddha,Action,Ram Charan,Rajamouli,2016,Telugu
+KalaChakra,Fantasy,Nani,Rajamouli,2012,Telugu
+RakshaVeerudu,Action,Ravi Teja,Rajamouli,2008,Telugu
+YuvaSamrat,Action,NTR,Rajamouli,2010,Telugu
+DesaRakshak,Drama,Sunil,Rajamouli,2011,Telugu
+SimhaRathna,Action,Balakrishna,Rajamouli,2013,Telugu
+AgniParvam,Fantasy,Anushka Shetty,Rajamouli,2015,Telugu
+RudraShakti,Action,Prabhas,Rajamouli,2019,Telugu
+AryaVeer,Romance,Allu Arjun,Sukumar,2006,Telugu
+PremaYatra,Romance,Allu Arjun,Sukumar,2008,Telugu
+RangaBhoomi,Drama,Ram Charan,Sukumar,2017,Telugu
+Pushkara,Action,Allu Arjun,Sukumar,2020,Telugu
+Chakravarthi,Action,Ram,Sukumar,2009,Telugu
+SwarnaRekha,Drama,Naga Chaitanya,Sukumar,2014,Telugu
+YuvathakuPilupu,Drama,Varun Tej,Sukumar,2016,Telugu
+AgniPariksha,Thriller,Vijay Deverakonda,Sukumar,2019,Telugu
+RakthaCharitraX,Action,Ravi Teja,Sukumar,2011,Telugu
+JanmaBhumi,Drama,Mahesh Babu,Sukumar,2013,Telugu
